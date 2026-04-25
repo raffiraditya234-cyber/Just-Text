@@ -1,0 +1,113 @@
+<!DOCTYPE html><html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Just text</title><style>
+body {
+  margin: 0;
+  height: 100vh;
+  background: #05010a;
+  font-family: 'Courier New', monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+.container {
+  width: 90%;
+  max-width: 400px;
+  padding: 25px;
+  border-radius: 20px;
+  border: 1px solid #7a00ff;
+  box-shadow: 0 0 25px #7a00ff55;
+  text-align: center;
+}
+
+.pp {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  margin: auto;
+  background: url('https://cdn.discordapp.com/attachments/1495401852811087953/1497262792938618940/Tak_berjudul27_20260405190359.png?ex=69ece223&is=69eb90a3&hm=4c835c507b4c44926dd47614afd4fbf7cebc2c9680aba5b6ae235a53d833dd87&') center/cover;
+  box-shadow: 0 0 20px #a855f7;
+}
+
+.name {
+  font-size: 32px;
+  margin: 20px 0;
+  color: #c084fc;
+  text-shadow: 0 0 10px #a855f7;
+}
+
+.text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #ddd;
+}
+
+.highlight {
+  color: #a855f7;
+}
+
+.footer {
+  margin-top: 25px;
+  font-size: 12px;
+  color: #888;
+}
+.error {
+  color: #00ff88;
+  text-shadow: 0 0 8px #00ff88;
+}
+
+.love {
+  color: #ff4d6d;
+  text-shadow: 0 0 8px #ff4d6d;
+}
+</style></head><body><div class="container">
+  <div class="pp"></div>  <div class="name">C1yell</div>  <div class="text">
+    "Aku bisa menembus <span class="highlight">keamanan sistemmu</span>,<br>
+    tapi aku tak pernah bisa<br>
+    menembus <span class="highlight">dinginnya hatimu</span>."<br><br>"Namaku mungkin hanya tersimpan<br>
+dalam sebuah file kecil,<br>
+tapi namamu selalu jadi <span class="highlight">root</span><br>
+di hatiku yang paling dalam.<br>
+<span class="error">Error 404:</span> <span class="love">Love Not Found</span>."
+
+  </div>  <div class="footer">
+    © 2026 C1yell — ALL RIGHTS RESERVED
+  </div>  <audio id="bgm" loop>
+    <source src="https://files.catbox.moe/905b8f.mp3" type="audio/mpeg">
+  </audio><button id="musicBtn" onclick="toggleMusic()" style="
+margin-top:20px;
+width:55px;
+height:55px;
+border:none;
+border-radius:50%;
+background:#7a00ff;
+color:white;
+box-shadow:0 0 15px #a855f7;
+cursor:pointer;
+font-size:22px;
+display:flex;
+align-items:center;
+justify-content:center;"> ▶ </button>
+
+</div><script>
+let isPlaying = false;
+const audio = document.getElementById("bgm");
+const btn = document.getElementById("musicBtn");
+
+function toggleMusic(){
+  if(!isPlaying){
+    audio.play();
+   btn.innerText = "✓"; // pakai innerHTML biar fleksibel
+    isPlaying = true;
+  } else {
+    audio.pause();
+    btn.innerText = "×";
+    isPlaying = false;
+  }
+}
+</script></body>
+</html>
